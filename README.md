@@ -5,15 +5,14 @@ Genre
 Physics-based arcade puzzelgame.
 
 Beschrijving
-je bent een vis en schiet bubbles 
+je bent een cannon in het water en schiet bubbles op vissen
 
 Gameplaykern
-Bal: wat is de bal in jouw thema.
-Targets of bumps: wat raakt de bal.
-Score: wanneer en hoeveel krijg je punten.
-Doel: wat is een geslaagde beurt of level.
-Stijl en sfeer
-Korte omschrijving van thema, kleuren en geluid.
+Bal: buuble
+Targets of bumps: vissen
+Score: als je een vis raakt
+Doel: oneindig upgraden
+Stijl en sfeer: in het water met vissen atlantis achtig thema
 
 Structuur van het level
 Bovenaan: schietplek.
